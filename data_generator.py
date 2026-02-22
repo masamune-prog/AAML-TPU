@@ -120,7 +120,9 @@ def gen_one_case(i, in_fd=None, c_fd=None, all_one=False, mode=0, shape_range=(4
 
     # print(K, M, N)
     # print(AmT)
+    # print(Am)
     # print(Bm)
+    # print(Cm)
 
     write_config(in_fd, K, M, N)
     write_matrix(in_fd, AmT)
